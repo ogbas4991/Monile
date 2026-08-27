@@ -1,0 +1,25 @@
+{
+  "name": "monile",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Monile — the open architecture layer for AI-native mobile apps. A fully tested TypeScript core: context, memory, privacy, actions, feedback, readiness.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p packages/core/tsconfig.json --noEmit",
+    "clean": "npm run clean --workspaces --if-present"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vitest": "^4.1.0"
+  }
+}
